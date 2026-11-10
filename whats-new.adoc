@@ -748,19 +748,3 @@ Você pode comparar vários componentes de custo da execução de cargas de trab
 ==== Nova experiência de integração para credenciais e links
 
 O Workload Factory aprimora a experiência de integração de credenciais e links, facilitando o início do uso. Após você criar sua conta e fazer login, selecione *Começar* em qualquer bloco de carga de trabalho, por exemplo *Armazenamento*, e a próxima página guiará você pelo processo de configuração passo a passo.
-
-
-
-[[11-august-2026]]
-== 11 de agosto de 2026
-
-
-
-[[amazon-fsx-for-netapp-ontap]]
-=== Amazon FSX para NetApp ONTAP
-
-
-
-==== Ações de volume disponíveis no explorador de volumes
-
-Todas as ações de volume estão disponíveis diretamente no Volumes explorer para um ou mais volumes. Isso torna mais rápido executar operações em nível de volume. As ações de volume incluem modificar configurações de volume, gerenciar snapshots e realizar outras tarefas de volume sem sair do Volumes explorer. Você também pode acessar essas ações na guia Volumes na visão geral do sistema de arquivos FSx for ONTAP.
