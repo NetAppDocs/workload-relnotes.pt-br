@@ -1,0 +1,30 @@
+= Monitore os volumes para análise automática por IA
+:allow-uri-read: 
+
+
+
+
+[[track-volumes-for-automatic-ai-analysis]]
+=== Monitore os volumes para análise automática por IA
+
+Você pode marcar volumes para análise automática por IA quando um problema de latência for detectado. Os resultados da análise são salvos por 72 horas e incluídos em e-mails de notificação, para que você possa verificar a causa sem precisar executar a análise manualmente.
+
+link:https://docs.netapp.com/us-en/workload-eda/task-analyze-latency-issues.html["Aprenda a analisar problemas de latência"^].
+
+
+
+[[clearer-explanations-of-the-root-causes-in-ai-analysis]]
+=== Explicações mais claras sobre as causas raiz na análise de IA
+
+Use a análise de IA para obter uma explicação mais clara do que pode ter causado um evento de latência. A análise verifica problemas relacionados ao FlexCache, pools de capacidade e sistemas de arquivos, bem como limites de throughput e IOPS, alto uso de SSD, saturação de gravação e outros volumes que usam os mesmos recursos.
+
+link:https://docs.netapp.com/us-en/workload-eda/task-analyze-latency-issues.html["Aprenda a analisar problemas de latência"^].
+
+
+
+[[latency-analysis-results-kept-for-72-hours]]
+=== Resultados da análise de latência mantidos por 72 horas
+
+Os resultados da análise de latência agora estão disponíveis na interface por 72 horas, em vez de 24 horas, permitindo que você revise uma análise anterior de um volume.
+
+link:https://docs.netapp.com/us-en/workload-eda/task-analyze-latency-issues.html["Aprenda a analisar problemas de latência"^].
