@@ -35,9 +35,6 @@
   <block id="2bc4b4a88d694b207aacb90573eb4b7f" category="doc">Cargas de trabalho EDA</block>
   <block id="48dc51848c127d267cdd7ab1bcd0fe5e" category="inline-link-macro">Saiba mais sobre como gerenciar recursos de IA</block>
   <block id="8d20116cd01bc3ce31dae628497af0dc" category="paragraph"><block ref="8d20116cd01bc3ce31dae628497af0dc" category="inline-link-macro-rx"></block></block>
-  <block id="9b988decb4830a521f8e1487584f0385" category="doc">Ações de volume disponíveis no explorador de volumes</block>
-  <block id="a0c01b4b61e4e5c8542aca4694a620d6" category="paragraph">Todas as ações de volume estão disponíveis diretamente no Volumes explorer para um ou mais volumes. Isso torna mais rápido executar operações em nível de volume. As ações de volume incluem modificar configurações de volume, gerenciar snapshots e realizar outras tarefas de volume sem sair do Volumes explorer. Você também pode acessar essas ações na guia Volumes na visão geral do sistema de arquivos FSx for ONTAP.</block>
-  <block id="7ade7e78371066efd6d4e823d8da1fd8" category="section-title">11 de agosto de 2026</block>
   <block id="8d8c52a0c2cdf249c1bf6acdbd825469" category="doc">Nova experiência de integração para credenciais e links</block>
   <block id="4f9abf683fceb68d04e55eccea1aef30" category="paragraph">O Workload Factory aprimora a experiência de integração de credenciais e links, facilitando o início do uso. Após você criar sua conta e fazer login, selecione *Começar* em qualquer bloco de carga de trabalho, por exemplo *Armazenamento*, e a próxima página guiará você pelo processo de configuração passo a passo.</block>
   <block id="1641126472d40ab162e3acf05ac611ba" category="section-title">30 de agosto de 2026</block>
@@ -213,7 +210,6 @@
   <block id="9312a185b7f4389cd2dc1b61172e5f20" category="paragraph">O diagrama que exibe os grupos de iniciadores para dispositivos de bloco na página Gerenciar acesso do cliente agora inclui mais detalhes sobre os hosts. Ao passar o cursor sobre um host no diagrama, os detalhes do host são exibidos, incluindo o nome do host, o ID da instância, o tipo de carga de trabalho, a região e o Nome Qualificado iSCSI (IQN).</block>
   <block id="6ea6cb3b2f3b5abc021a1f0e4229c7fc" category="inline-link-macro">Configure as notificações no console do Workload Factory</block>
   <block id="a518b4e2bba0d0ce3d0ecdc772d503ed" category="paragraph"><block ref="a518b4e2bba0d0ce3d0ecdc772d503ed" category="inline-link-macro-rx"></block></block>
-  <block id="41d8c250ba5deffd33a0d05e7f94eaf4" category="paragraph">Toda a documentação de links agora está incluída na documentação de configuração e administração do Workload Factory. Você ainda pode consultar a <block ref="25b81a757714a127c9c382013e960ce5" category="inline-link-macro-rx"></block> documentação do Workload Factory FSx for ONTAP e encontrar links para as páginas relevantes na documentação de configuração e administração.</block>
   <block id="40a8a1ceba59de4101cf77a14d6fb2d5" category="section-title">Aprimoramento de e-mail para problemas de boa arquitetura</block>
   <block id="954ae82c2d96e9bd8c7d4e143bf3c187" category="paragraph">O novo design do e-mail fornece mais detalhes e contexto para os problemas de configuração detectados pelo Workload Factory. O e-mail inclui o número de recursos analisados, quantos apresentam avisos ou problemas críticos e quais são esses problemas. O e-mail também inclui um link para o painel bem arquitetado do FSx for ONTAP, para que você possa resolver os problemas imediatamente.</block>
   <block id="1854fdec65dd4a2dd839c666aba07186" category="section-title">Aprimoramentos do dashboard bem arquitetado</block>
@@ -280,4 +276,13 @@
   <block id="b38510edecee128bcf57a2052192d3fa" category="paragraph"><block ref="b38510edecee128bcf57a2052192d3fa" category="inline-image-macro-rx" type="image"></block></block>
   <block id="33d18edd919b0af815bbf108537020f0" category="paragraph"><block ref="33d18edd919b0af815bbf108537020f0" category="inline-image-macro-rx" type="image"></block></block>
   <block id="066f3a9431c48361a10c813b2b187f91" category="section-title">02 de novembro de 2026</block>
+  <block id="81a9f96e5c919c4cddd5e8baf33bc31f" category="doc">Edite o título e a descrição personalizados do painel</block>
+  <block id="e2c2437b93fb3b379ae799b9c5ec87b7" category="paragraph">Você pode editar o título e a descrição de um painel personalizado no catálogo de painéis ou na visualização do painel para mantê-los precisos conforme o painel mudar. Ambos os campos são obrigatórios, e dois painéis podem ter o mesmo título.</block>
+  <block id="d030448981400ac2939566a8b11f10ec" category="inline-link-macro">Aprenda a gerenciar painéis personalizados</block>
+  <block id="a0df1d3fd3bf97547f178fc3a2c15747" category="paragraph"><block ref="a0df1d3fd3bf97547f178fc3a2c15747" category="inline-link-macro-rx"></block></block>
+  <block id="e84199af3f0a22cf508c7275319c9d81" category="section-title">Associe vários sistemas de arquivos do FSx for ONTAP a um link</block>
+  <block id="9618a351b6032a7e1eee8e331d0dc5d5" category="paragraph">Agora você pode associar vários sistemas de arquivos do FSx for ONTAP a um link novo ou existente em um único fluxo de trabalho, em vez de repetir a associação para cada sistema de arquivos. Você pode autenticar o link inserindo as credenciais do ONTAP para cada sistema de arquivos ou aplicando as mesmas credenciais a vários sistemas de arquivos.</block>
+  <block id="cdad6ce692e2082641da7e7892d7c476" category="inline-link-macro">Aprenda como associar um link aos sistemas de arquivos FSx for ONTAP</block>
+  <block id="f2cb80592d2645e80d96ee47d68c03e3" category="paragraph"><block ref="f2cb80592d2645e80d96ee47d68c03e3" category="inline-link-macro-rx"></block></block>
+  <block id="5fd02484bbe1124b48ec6e3c36e522cb" category="section-title">26 de novembro de 2026</block>
 </blocks>
