@@ -15,6 +15,56 @@ Saiba mais sobre as alterações mais recentes nas cargas de trabalho que fazem 
 
 
 
+[[27-november-2026]]
+== 27 de novembro de 2026
+
+
+
+[[amazon-fsx-for-netapp-ontap]]
+=== Amazon FSX para NetApp ONTAP
+
+
+
+==== Aprimoramentos do dashboard bem arquitetado
+
+O Workload Factory agora inclui os seguintes aprimoramentos no painel bem arquitetado.
+
+
+
+===== Novas recomendações para cargas de trabalho do SAP HANA na análise de arquitetura bem estruturada
+
+O Workload Factory agora inclui as seguintes configurações do SAP HANA na análise de boa arquitetura para os sistemas de arquivos FSx for ONTAP:
+
+* *Proteção contra ransomware para SAP HANA*: recomenda desativar a proteção autônoma contra ransomware com IA (ARP/AI) do NetApp nos volumes de dados e logs do SAP HANA e protegê-los com snapshots invioláveis do SnapCenter.
+* *Implantação em zona de disponibilidade única*: recomenda colocar os volumes de dados e de log do SAP HANA em um sistema de arquivos Single-AZ.
+* *VM de storage dedicada para SAP HANA*: recomenda-se usar uma VM de storage dedicada ao SAP HANA.
+* *VMs de storage separadas para volumes de dados e de log*: recomenda-se fornecer os volumes de dados e de log do SAP HANA a partir de VMs de storage separadas.
+* *Volumes dedicados*: recomenda volumes separados para dados, logs e volumes compartilhados do SAP HANA.
+* *Estilo de volume*: recomenda volumes FlexVol para os volumes de dados, logs e compartilhados do SAP HANA.
+* *Tamanho máximo de transferência TCP do NFS*: recomenda-se definir o tamanho máximo de transferência TCP do NFS como 262144 nas VMs de storage que atendem ao SAP HANA.
+* *Posicionamento de sub-rede*: recomenda implantar a instância EC2 que executa o SAP HANA na mesma sub-rede que o sistema de arquivos que contém os volumes do SAP HANA.
+* *Snapshots consistentes com a aplicação*: recomenda proteger os volumes de dados do SAP HANA com o SnapCenter plug-in for SAP HANA ou snapshots de dados do SAP HANA.
+* *Tiering de dados frios*: recomenda a política de tiering "None" para volumes de dados, log e compartilhados do SAP HANA, para que os dados ativos do banco de dados permaneçam em storage de alto desempenho.
+
+
+
+
+===== Novas recomendações para cargas de trabalho do Kubernetes na análise de boa arquitetura
+
+A Workload Factory agora inclui as seguintes configurações do Kubernetes na análise de boa arquitetura para sistemas de arquivos FSx for ONTAP:
+
+* *Expiração do Snapshot*: recomenda excluir o VolumeSnapshot no Kubernetes para que o Kubernetes e o storage permaneçam sincronizados.
+* *Volumes NAS inativos* e *dispositivos de bloco inativos*: recomenda arquivar os dados na camada de pool de capacidade ou remover os volumes persistentes no Kubernetes.
+* *Use o Trident para volumes persistentes do Kubernetes*: recomenda-se o provisionamento de volumes persistentes do Kubernetes com o NetApp Trident para que o Kubernetes gerencie todo o ciclo de vida do volume.
+* *modelo de provisionamento do Trident*: recomenda-se usar o provisionamento do Trident NAS Economy para ambientes Kubernetes de grande escala.
+* *Contagem de volumes*: recomenda-se reduzir o número de volumes em um sistema de arquivos antes que ele atinja seu limite de volumes, para que o Kubernetes possa criar novos volumes persistentes após atingir o limite.
+* *Margem de capacidade do volume*: para volumes que dão suporte a volumes persistentes do Kubernetes, recomenda-se expandir a solicitação de volume persistente ou usar a _Autogrow Policy_ do Trident em vez de redimensionar o volume. O limite de 80% permanece inalterado.
+
+
+link:https://docs.netapp.com/us-en/workload-fsx-ontap/configuration-analysis.html["Saiba mais sobre a análise de arquitetura bem projetada."]
+
+
+
 [[26-november-2026]]
 == 26 de novembro de 2026
 
